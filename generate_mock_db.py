@@ -7,7 +7,7 @@ import random
 # --- Configuration ---
 # IMPORTANT: Replace with your MongoDB Atlas connection string
 # and the credentials you created in the Atlas UI.
-MONGO_URI = "mongodb+srv://clofast:4yGdDilByRg48xYW@cluster0.fslscxb.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+MONGO_URI = ""
 DB_NAME = "salesDB"
 COLLECTION_NAME = "transactions"
 NUM_RECORDS = 500  # Number of mock records to generate
