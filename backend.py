@@ -11,10 +11,10 @@ from pymongo import MongoClient
 # It's recommended to use environment variables for sensitive data in production.
 
 # Gemini API Configuration
-GEMINI_API_KEY = "AIzaSyBQQueUHknJUjM61noyWdySykKrmypYX3k"
+GEMINI_API_KEY = ""
 
 # MongoDB Configuration
-MONGO_URI = "mongodb+srv://clofast:4yGdDilByRg48xYW@cluster0.fslscxb.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+MONGO_URI = ""
 DB_NAME = "salesDB"
 COLLECTION_NAME = "transactions"
 
